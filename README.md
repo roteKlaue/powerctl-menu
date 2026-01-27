@@ -30,4 +30,35 @@ If not clear enough, here a quick explanation of the configuration:
 + `shutdown`: which command to execute when selecting this option
 + `theme`: which css file to load for styling
 
+## Styling
 If `theme` is not set, the popup will use your current gtk theme.
+
+Here is a file called `dark-frosted-glas.css`.
+```
+* {
+    background-color: transparent;
+    color: #e0e0e0;
+}
+
+button {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+window {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+button:focus  {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    background-color: rgba(255,255,255,0.08);
+}
+```
+This file and more can be found in the `/theme` subfolder in this repository.
