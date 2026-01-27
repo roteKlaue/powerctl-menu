@@ -66,5 +66,6 @@ This file and more can be found in the `/theme` subfolder in this repository.
 
 ### Screenshot
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b10b95a2-4211-4b37-b616-097c47793a42" />
+<img width="2160" height="1440" alt="screenshot_2026-01-27_17-52-17" src="https://github.com/user-attachments/assets/a71d5b1e-d871-43ab-99a1-9baa8e6283d1" />
 
 
