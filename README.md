@@ -29,6 +29,7 @@ If not clear enough, here a quick explanation of the configuration:
 + `restart`: which command to execute when selecting this option 
 + `shutdown`: which command to execute when selecting this option
 + `theme`: which css file to load for styling
+  + must be an absolute path 
 
 ## Styling
 If `theme` is not set, the popup will use your current gtk theme.
@@ -62,3 +63,7 @@ button:focus  {
 }
 ```
 This file and more can be found in the `/theme` subfolder in this repository.
+
+### Screenshot
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/3a3a140e-08ea-4650-bbfe-46181f840242" />
+
