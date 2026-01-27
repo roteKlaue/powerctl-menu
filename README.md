@@ -65,5 +65,6 @@ button:focus  {
 This file and more can be found in the `/theme` subfolder in this repository.
 
 ### Screenshot
-<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/3a3a140e-08ea-4650-bbfe-46181f840242" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b10b95a2-4211-4b37-b616-097c47793a42" />
+
 
