@@ -1,0 +1,28 @@
+* {
+    background-color: transparent;
+    color: #e0e0e0;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #51087e;
+    box-shadow: none;
+    outline: none;
+}
+
+window {
+    background-color: rgba(0, 9, 33, 0.8);
+    border-radius: 5px;
+    padding: 12px;
+    /* 
+     * Removed because of interference with hyprland border
+     * border: 2px # 51087esolid;
+    */
+    border-color: transparent;
+}
+
+button:focus  {
+    background-color: rgba(168, 0, 115, 1);
+    box-shadow: none;
+    outline: none;
+}
