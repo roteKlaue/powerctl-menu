@@ -10,11 +10,7 @@ typedef struct {
 } AppState;
 
 static void update_selection(const AppState *state) {
-    for (int i = 0; i < BUTTON_COUNT; i++) {
-        if (i == state->selected_index) {
-            gtk_widget_grab_focus(state->buttons[i]);
-        }
-    }
+    gtk_widget_grab_focus(state->buttons[state->selected_index]);
 }
 
 static void on_button_clicked(GtkButton *button, gpointer data) {
@@ -58,11 +54,9 @@ static void load_css_from_config(GtkWidget *window) {
     g_object_unref(provider);
 }
 
-
-
-static gboolean on_key_press(GtkWidget *widget, const GdkEventKey *event, gpointer data) {
+static gboolean on_key_press(const GtkWidget *widget, const GdkEventKey *event, gpointer data) {
     AppState *state = data;
-    (void *) widget;
+    (void) widget;
 
     switch (event->keyval) {
         case GDK_KEY_Escape:
@@ -105,9 +99,6 @@ int main(int argc, char **argv) {
     gtk_window_set_resizable(GTK_WINDOW(window), false);
     gtk_window_set_keep_above(GTK_WINDOW(window), true);
     gtk_window_set_type_hint(GTK_WINDOW(window), GDK_WINDOW_TYPE_HINT_UTILITY);
-    gtk_window_set_skip_taskbar_hint(GTK_WINDOW(window), true);
-    gtk_window_set_skip_pager_hint(GTK_WINDOW(window), true);
-    gtk_window_set_keep_above(GTK_WINDOW(window), true);
     gtk_window_set_skip_taskbar_hint(GTK_WINDOW(window), true);
     gtk_window_set_skip_pager_hint(GTK_WINDOW(window), true);
     gtk_window_set_accept_focus(GTK_WINDOW(window), true);
